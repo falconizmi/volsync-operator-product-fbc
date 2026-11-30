@@ -13,6 +13,7 @@ spec:
         - quay.io/redhat-user-workloads/volsync-tenant/volsync-bundle-0-15
         - quay.io/redhat-user-workloads/volsync-tenant/volsync-bundle-0-16
         - quay.io/redhat-user-workloads/volsync-tenant/volsync-bundle-0-17
+        - quay.io/redhat-user-workloads/volsync-tenant/volsync-bundle-0-18
       source: registry.redhat.io/rhacm2/volsync-operator-bundle
     - mirrorSourcePolicy: AllowContactingSource
       mirrors:
@@ -22,4 +23,5 @@ spec:
         - quay.io/redhat-user-workloads/volsync-tenant/volsync-0-15
         - quay.io/redhat-user-workloads/volsync-tenant/volsync-0-16
         - quay.io/redhat-user-workloads/volsync-tenant/volsync-0-17
+        - quay.io/redhat-user-workloads/volsync-tenant/volsync-0-18
       source: registry.redhat.io/rhacm2/volsync-rhel9
