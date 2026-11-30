@@ -80,6 +80,9 @@ entries:
       - name: volsync-product.v0.17.1
         skipRange: '>=0.4.0 <0.17.1'
         replaces: volsync-product.v0.17.0
+      - name: volsync-product.v0.18.0
+        skipRange: '>=0.4.0 <0.18.0'
+        replaces: volsync-product.v0.17.1
     name: stable
     package: volsync-product
     schema: olm.channel
@@ -197,6 +200,12 @@ entries:
       - name: volsync-product.v0.17.1
         skipRange: '>=0.4.0 <0.17.1'
         replaces: volsync-product.v0.17.0
+  - name: stable-0.18
+    package: volsync-product
+    schema: olm.channel
+    entries:
+      - name: volsync-product.v0.18.0
+        skipRange: '>=0.4.0 <0.18.0'
   - entries:
       - name: volsync-product.v0.7.1
         replaces: volsync-product.v0.7.0
@@ -338,6 +347,9 @@ entries:
   - image: registry.redhat.io/rhacm2/volsync-operator-bundle@sha256:ad480fbd585ddc8f3d03f27470a9675c6a1e4250baff8b4d4f22853a1c5eff0c
     schema: olm.bundle
     name: volsync-product.v0.17.1
+  - image: registry.redhat.io/rhacm2/volsync-operator-bundle@sha256:beace9fe1e8140807ca5a44fa16f9b105335ff756de06d1dd27a387dac198eca
+    schema: olm.bundle
+    name: volsync-product.v0.18.0
   - image: registry.redhat.io/rhacm2/volsync-operator-bundle@sha256:94a9dec0ec4c0a03cb273c00e3656011e11941b4a99184f0a3ddee063f13206e
     schema: olm.bundle
     name: volsync-product.v0.5.2
